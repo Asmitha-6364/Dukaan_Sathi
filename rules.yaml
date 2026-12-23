@@ -1,0 +1,29 @@
+# Seller-configurable post-purchase return & escalation rules for Meena (Jaipur Saree Mahal)
+
+returns:
+  auto_approve_replacement_max_value: 1000
+  require_photo_for_auto_approve: true
+  auto_approve_reasons:
+    - damaged
+    - wrong_item
+  escalate_reasons:
+    - changed_mind
+    - other
+  cash_refund_always_requires_human: true
+  return_window_days: 7
+
+escalation:
+  high_order_value_threshold: 3000
+  min_confidence: 0.50
+  max_failed_delivery_attempts: 2
+  legal_keywords:
+    - consumer court
+    - ncdrc
+    - lawyer
+    - legal notice
+    - police
+    - court
+    - fraud
+    - scam
+    - cheating
+    - dhokha
